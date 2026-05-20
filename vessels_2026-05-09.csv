@@ -1,0 +1,41 @@
+name,type,year_built,gross_tonnage,deadweight,length,beam,detail_link,departure_date,last_port_country,last_port_name,arrival_date,destination_port_country,destination_port_name,destination_port_lat,destination_port_lon,reported_status,report_date
+WADI ALMOLOUK,Bulk Carrier,2020,44732,82318,229.00,32.26,https://www.vesselfinder.com/vessels/details/9897999,,Korea,"Gunsan, Korea","May 9, 16:00",Korea,"Incheon, Korea",,,Under way,2026-05-09 02:01
+WADI ALARISH,Bulk Carrier,2024,44560,82234,229.00,32.26,https://www.vesselfinder.com/vessels/details/9952672,,Hong Kong,"Hong Kong Anch., Hong Kong","May 11, 00:00",Brazil,"Santos, Brazil",,,-,2026-05-09 02:01
+WADI ALMALEKAT,Bulk Carrier,2017,44069,81227,229.00,32.26,https://www.vesselfinder.com/vessels/details/9763904,,Pakistan,"Karachi Anch., Pakistan",,Pakistan,"Karachi, Pakistan",,,-,2026-05-09 02:01
+WADI ALKARM,Bulk Carrier,2011,43736,80533,229.00,32.24,https://www.vesselfinder.com/vessels/details/9460760,,Turkey,"Tuzla, Turkey",,,,,,Moored,2026-05-09 02:01
+WADI SAFAGA,Bulk Carrier,2010,43736,80443,228.90,32.24,https://www.vesselfinder.com/vessels/details/9460734,,Portugal,"Trafaria, Portugal",,Spain,"Barcelona Anch., Spain",,,At anchor,2026-05-09 02:01
+WADI TIBA,Bulk Carrier,2011,43736,80469,229.00,32.24,https://www.vesselfinder.com/vessels/details/9460746,,Egypt,"Port Said Anch., Egypt",,Egypt,"Safaga, Egypt",,,-,2026-05-09 02:01
+WADI ALYARMOUK,Bulk Carrier,2010,43726,80384,228.90,32.24,https://www.vesselfinder.com/vessels/details/9460772,,Egypt,"Alexandria Anch., Egypt","May 9, 18:00",Russia,"Novorossiysk, Russia",,,Under way,2026-05-09 02:02
+ESNA,Bulk Carrier,1998,38464,71598,223.70,32.20,https://www.vesselfinder.com/vessels/details/9139268,,Egypt,"Dumyat (Damietta) Anch., Egypt",,Russia,"Tuapse, Russia",,,-,2026-05-09 02:02
+EDFU,Bulk Carrier,1997,38464,71572,223.70,32.20,https://www.vesselfinder.com/vessels/details/9139256,,Italy,"Ravenna, Italy","May 10, 22:00",Russia,"Tuapse, Russia",,,Under way,2026-05-09 02:02
+WADI AL KARNAK,Bulk Carrier,1997,37028,70090,225.00,32.20,https://www.vesselfinder.com/vessels/details/9127136,,Egypt,"Port Said Anch., Egypt","May 13, 14:00",Russia,"Kavkaz, Russia",,,At anchor,2026-05-09 02:02
+WADI ALARAB,Bulk Carrier,1995,37027,64214,225.00,32.20,https://www.vesselfinder.com/vessels/details/9107681,,Egypt,,,Egypt,"As Suways / Suez Port, Egypt",,,-,2026-05-09 02:02
+WADI ALRAYAN,Container Ship,2000,34749,40301,215.00,32.20,https://www.vesselfinder.com/vessels/details/9208875,,Malaysia,"Port Klang, Malaysia","May 11, 23:30",India,"Chennai (ex Madras), India",,,-,2026-05-09 02:02
+WADI FERAN,Bulk Carrier,2011,33234,57282,190.00,32.26,https://www.vesselfinder.com/vessels/details/9460083,,Taiwan,"Kaohsiung, Taiwan",,Destination not available,,,,Moored,2026-05-09 02:03
+WADI ALBOSTAN,Bulk Carrier,2011,33234,57320,190.00,32.26,https://www.vesselfinder.com/vessels/details/9460722,,Egypt,"Port Said Anch., Egypt",,Italy,"Venezia Anch., Italy",,,At anchor,2026-05-09 02:03
+EGY CROWN,Container Ship,2000,14241,18425,158.74,24.00,https://www.vesselfinder.com/vessels/details/9216107,,Egypt,"Alexandria, Egypt","May 9, 08:00",,,,,Under way,2026-05-09 02:03
+EGY FUTURE,Container Ship,1998,13977,18425,158.70,24.00,https://www.vesselfinder.com/vessels/details/9127538,,Egypt,"Dumyat (Damietta) Anch., Egypt",,Destination not available,,,,Under way,2026-05-09 02:03
+AL HURREYA 2,Ro-Ro Cargo Ship,2007,13529,5904,139.50,23.63,https://www.vesselfinder.com/vessels/details/9309136,,Saudi Arabia,"Duuba, Saudi Arabia","May 9, 02:50",,,,,-,2026-05-09 02:03
+AL HURREYA,Ro-Ro Cargo Ship,2005,13529,5904,139.50,23.63,https://www.vesselfinder.com/vessels/details/9266487,,Saudi Arabia,"Duuba, Saudi Arabia",,Egypt,"Safaga, Egypt",,,-,2026-05-09 02:03
+ELREEDY STAR,General Cargo Ship,1998,13066,20537,153.22,23.60,https://www.vesselfinder.com/vessels/details/9161182,,Djibouti,"Djibouti Anch., Djibouti",,Somalia,"Berbera, Somalia",,,-,2026-05-09 02:03
+EGY SKY,Container Ship,2007,10308,12720,148.53,22.70,https://www.vesselfinder.com/vessels/details/9366483,,Egypt,"Port Said East, Egypt",,,,,,Moored,2026-05-09 02:04
+ATHINEA,Crude Oil Tanker,2006,60788,107160,248.00,43.00,https://www.vesselfinder.com/vessels/details/9291248,,Egypt,"As Suways (Suez) Anch., Egypt","Jun 5, 16:00",,,,,-,2026-05-09 02:04
+ETC RAMSIS,Crude Oil Tanker,2003,59574,110673,246.00,42.00,https://www.vesselfinder.com/vessels/details/9260809,,Egypt,"As Suways (Suez) Anch., Egypt",,Egypt,"Mersa El Hamra Term., Egypt",,,-,2026-05-09 02:04
+ALEXIA 3,Crude Oil Tanker,1999,56841,105570,248.00,43.00,https://www.vesselfinder.com/vessels/details/9173721,,,,,,,,,,2026-05-09 02:04
+CHRIS,Crude Oil Tanker,2004,49838,105778,239.10,42.00,https://www.vesselfinder.com/vessels/details/9304643,,Egypt,"Mersa El Hamra Term., Egypt","May 9, 09:00",Egypt,"Suez Canal, Egypt",,,Under way,2026-05-09 02:04
+AL NABILA 6,Chemical/Oil Products Tanker,2003,22184,34810,171.20,27.40,https://www.vesselfinder.com/vessels/details/9236987,,Egypt,"Port Said Anch., Egypt",,Destination not available,,,,Under way,2026-05-09 02:04
+SHARIFA 5,Chemical/Oil Products Tanker,2006,19758,29015,175.50,29.20,https://www.vesselfinder.com/vessels/details/9340594,,Egypt,"As Suways / Suez Port Anch., Egypt",,,,,,-,2026-05-09 02:05
+NAGDA1,Oil Products Tanker,1984,2042,3220,87.56,15.51,https://www.vesselfinder.com/vessels/details/8215364,,,,,Destination not available,,,,-,2026-05-09 02:05
+NAGDA 2,Oil Products Tanker,1984,2042,3220,87.56,15.51,https://www.vesselfinder.com/vessels/details/8215376,,,,,,,,,,2026-05-09 02:05
+CPCVI,Bunkering Tanker,2015,1581,2397,74.15,12.40,https://www.vesselfinder.com/vessels/details/9758181,,Egypt,"As Suways / Suez Port, Egypt",,Destination not available,,,,Under way,2026-05-09 02:05
+CPC IV,Oil Products Tanker,2021,1129,1681,66.60,11.50,https://www.vesselfinder.com/vessels/details/9919606,,Egypt,"Alexandria, Egypt",,Egypt,"Alexandria, Egypt",,,Under way,2026-05-09 02:05
+CPC II,Bunkering Tanker,2012,1049,1601,65.60,11.50,https://www.vesselfinder.com/vessels/details/9659907,,Egypt,"As Suways / Suez Port, Egypt",,Destination not available,,,,Under way,2026-05-09 02:05
+CPC I,Bunkering Tanker,2012,1049,1601,65.60,11.50,https://www.vesselfinder.com/vessels/details/9620267,,Egypt,"As Suways / Suez Port, Egypt",,Destination not available,,,,Moored,2026-05-09 02:05
+MISR 1,Bunkering Tanker,2015,1021,1754,68.06,10.80,https://www.vesselfinder.com/vessels/details/9763368,,Egypt,"As Suways / Suez Port, Egypt",,Destination not available,,,,Moored,2026-05-09 02:06
+MISR 2,Bunkering Tanker,2019,1021,1750,68.06,10.80,https://www.vesselfinder.com/vessels/details/9871672,,Egypt,"As Suways / Suez Port, Egypt",,Destination not available,,,,Under way,2026-05-09 02:06
+MISR 3,Bunkering Tanker,2019,998,1750,68.06,10.80,https://www.vesselfinder.com/vessels/details/9871684,,Egypt,"As Suways / Suez Port, Egypt",,Destination not available,,,,Moored,2026-05-09 02:06
+NISR 3,Bunkering Tanker,1980,687,965,56.57,10.00,https://www.vesselfinder.com/vessels/details/7821233,,,,,,,,,,2026-05-09 02:06
+EMDAD 1,Oil Products Tanker,2019,500,900,47.70,9.00,https://www.vesselfinder.com/vessels/details/9672076,,Egypt,"Ismailia Anch., Egypt",,Destination not available,,,,-,2026-05-09 02:06
+CPCIII,Oil Products Tanker,2013,499,810,49.99,9.50,https://www.vesselfinder.com/vessels/details/9653355,,Egypt,"Alexandria, Egypt",,Destination not available,,,,-,2026-05-09 02:06
+HEBAT ALLAH 1,Bunkering Tanker,1985,494,700,44.51,8.51,https://www.vesselfinder.com/vessels/details/8518132,,,,,,,,,,2026-05-09 02:06
+ALEX STAR,Bunkering Tanker,1999,311,297,36.75,7.60,https://www.vesselfinder.com/vessels/details/8999582,,,,,,,,,,2026-05-09 02:07
